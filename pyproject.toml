@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reelcraft-timeline"
+version = "0.1.0"
+description = "Reproducible local video editing timelines"
+requires-python = ">=3.9"
+readme = "README.md"
+license = {file = "LICENSE"}
+dependencies = []
+
+[project.scripts]
+reelcraft = "reelcraft:main"
+
+[tool.setuptools]
+py-modules = ["reelcraft"]
